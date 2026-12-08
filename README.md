@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Darwin 👋
 
-<!--
-**darwin-marcani/darwin-marcani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Sistemas en Madrid, enfocado en ciberseguridad y desarrollo web.
+Máster de Formación Permanente en Ciberseguridad Defensiva y Ofensiva (UCM).
 
-Here are some ideas to get you started:
+## Tecnologías
+- **Desarrollo:** JavaScript, PHP/Laravel, Angular, Node.js, Python, HTML, CSS
+- **Sistemas y herramientas:** Linux, Windows, Docker, Git, Wireshark
+- **Seguridad:** análisis forense básico, OSINT, RGPD, ISO/IEC 27001
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+- [Laboratorios de Ciberseguridad](https://github.com/darwin-marcani/Laboratorios-Ciberseguridad): prácticas y documentación técnica
+- [CEAB](https://github.com/darwin-marcani/CEAB): proyecto de grado, aplicación web para una panadería
+
+## Contacto
+[LinkedIn](https://linkedin.com/in/darwin-marcani)
